@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MAUEST - Mehr Awam University</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="topbar">
+    <span>info@mauest.edu.pk</span>
+    <span>+92 244 937 4401</span>
+    <span>Sakrand, Sindh, Pakistan</span>
+  </div>
+
+  <header>
+    <div class="logo">
+      <div class="seal">M</div>
+      <div>
+        <h2>MAUEST</h2>
+        <p>Mehr Awam University of Engineering, Science & Technology</p>
+      </div>
+    </div>
+
+    <button class="menu-btn" onclick="toggleMenu()">Menu</button>
+
+    <nav id="nav">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#faculties">Faculties</a>
+      <a href="#departments">Departments</a>
+      <a href="#admissions">Admissions</a>
+      <a href="#research">Research</a>
+      <a href="#life">Campus Life</a>
+      <a href="#contact">Contact</a>
+      <a class="apply" href="#admissions">Apply Now</a>
+    </nav>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <p class="tag">Public Sector University Profile</p>
+      <h1>Mehr Awam University of Engineering, Science & Technology</h1>
+      <p>
+        A complete fictional university website inspired by the structure and tone of
+        established engineering universities in Sindh, with faculties, departments,
+        admissions, research, campus services, and student support.
+      </p>
+      <a href="#admissions" class="btn">Apply Now</a>
+      <a href="#departments" class="btn light">Explore Departments</a>
+    </div>
+  </section>
+
+  <section id="about" class="section two-col">
+    <div>
+      <p class="tag">Vice Chancellor's Message</p>
+      <h2>Education with discipline, research, and service</h2>
+      <p>
+        MAUEST prepares graduates who can design infrastructure, build software,
+        improve energy systems, protect the environment, and serve communities with
+        professional ethics. Our academic model connects lectures with laboratories,
+        field visits, studios, workshops, internships, and final year design projects.
+      </p>
+      <p>
+        The university maintains a strong focus on merit, transparency, student support,
+        and practical skill development so learners from cities, towns, and rural areas
+        can enter modern professions with confidence.
+      </p>
+    </div>
+
+    <div class="notice">
+      <h2>News & Updates</h2>
+      <article><b>General</b><p>Spring 2026 admissions schedule announced.</p></article>
+      <article><b>Postgraduate</b><p>Research proposal defence week begins from 27 May 2026.</p></article>
+      <article><b>Tender</b><p>Procurement notice issued for smart classroom equipment.</p></article>
+      <article><b>Examination</b><p>Mid-term timetable for 24 Batch has been uploaded.</p></article>
+    </div>
+  </section>
+
+  <section class="stats-section">
+    <h2>Academic Strength</h2>
+    <div class="stats">
+      <div><h3>03</h3><p>Faculties</p></div>
+      <div><h3>09</h3><p>Departments</p></div>
+      <div><h3>42</h3><p>Laboratories</p></div>
+      <div><h3>6510</h3><p>Students</p></div>
+    </div>
+  </section>
+
+  <section id="faculties" class="section">
+    <p class="tag">Faculties</p>
+    <h2>Academic leadership and departments</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Faculty of Computer Engineering</h3>
+        <p><b>Dean:</b> Prof. Dr. Samina Rahu</p>
+        <p>Computing education through systems design, software practice, data intelligence, and responsible automation.</p>
+      </div>
+      <div class="card">
+        <h3>Faculty of Civil and Mechanical Engineering</h3>
+        <p><b>Dean:</b> Prof. Dr. Noman Ahmed Memon</p>
+        <p>Infrastructure, manufacturing, materials, mechanics, construction, and regional development.</p>
+      </div>
+      <div class="card">
+        <h3>Faculty of Electrical and Environmental Engineering</h3>
+        <p><b>Dean:</b> Prof. Dr. Tariq Ali Junejo</p>
+        <p>Power systems, electronics, communications, renewable energy, water, climate, and sustainability.</p>
+      </div>
+    </div>
+  </section>
+<input
+  type="text"
+  id="departmentSearch"
+  onkeyup="searchDepartments()"
+  placeholder="Search departments..."
+/>
+
+  <section id="departments" class="section gray">
+    <p class="tag">Departments</p>
+    <h2>Teaching Departments</h2>
+    <div class="dept-grid">
+      <div class="dept"><span>AI</span><h3>Artificial Intelligence</h3><p>Chairman: Prof. Dr. Asma Baloch</p></div>
+      <div class="dept"><span>CSE</span><h3>Computer Systems Engineering</h3><p>Chairman: Prof. Dr. Faraz Hussain Chandio</p></div>
+      <div class="dept"><span>SE</span><h3>Software Engineering</h3><p>Chairman: Dr. Hina Shaikh</p></div>
+      <div class="dept"><span>DS</span><h3>Data Science</h3><p>Chairman: Dr. Kashif Ali Laghari</p></div>
+      <div class="dept"><span>CE</span><h3>Civil Engineering</h3><p>Chairman: Prof. Dr. Saeed Ahmed Palijo</p></div>
+      <div class="dept"><span>ME</span><h3>Mechanical Engineering</h3><p>Chairman: Prof. Dr. Abdul Basit Korai</p></div>
+      <div class="dept"><span>ARCH</span><h3>Architecture and Planning</h3><p>Chairman: Dr. Mehwish Ansari</p></div>
+      <div class="dept"><span>EE</span><h3>Electrical Engineering</h3><p>Chairman: Prof. Dr. Jamil Ahmed Soomro</p></div>
+      <div class="dept"><span>ENV</span><h3>Environmental Engineering</h3><p>Chairman: Dr. Sadaf Qureshi</p></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <p class="tag">Department Profile Example</p>
+    <h2>Department of Artificial Intelligence</h2>
+    <p>
+      The Department of Artificial Intelligence prepares graduates in machine learning,
+      robotics, computer vision, knowledge engineering, intelligent automation, and
+      ethical AI systems. The department offers BS Artificial Intelligence, MS Artificial
+      Intelligence, and PhD Intelligent Systems.
+    </p>
+
+    <h3>Laboratories</h3>
+    <ul>
+      <li>Machine Learning Studio</li>
+      <li>Robotics and Vision Lab</li>
+      <li>Natural Language Computing Lab</li>
+      <li>Responsible AI Policy Cell</li>
+    </ul>
+
+    <h3>Faculty Members</h3>
+    <table>
+      <tr><th>Name</th><th>Designation</th><th>Area</th></tr>
+      <tr><td>Prof. Dr. Naveed Akhtar</td><td>Professor</td><td>Machine Learning</td></tr>
+      <tr><td>Dr. Shazia Memon</td><td>Associate Professor</td><td>Computer Vision</td></tr>
+      <tr><td>Dr. Yasir Kalhoro</td><td>Lecturer</td><td>Robotics</td></tr>
+      <tr><td>Engr. Rubina Lashari</td><td>Lecturer</td><td>Data Engineering</td></tr>
+    </table>
+  </section>
+
+  <section id="admissions" class="section gray">
+    <p class="tag">Admissions 2026</p>
+    <h2>Apply from A to Z</h2>
+    <ol>
+      <li>Explore undergraduate and postgraduate programs.</li>
+      <li>Check eligibility, domicile requirements, and test policy.</li>
+      <li>Submit online admission form and documents.</li>
+      <li>Appear in pre-entry test or departmental interview.</li>
+      <li>Track merit lists and submit fee challan.</li>
+      <li>Report for verification, orientation, and registration.</li>
+    </ol>
+
+    <h3>Important Schedule</h3>
+    <table>
+      <tr><th>Activity</th><th>Date</th><th>Office</th></tr>
+      <tr><td>Online forms open</td><td>20 May 2026</td><td>Admissions Office</td></tr>
+      <tr><td>Pre-entry test</td><td>12 July 2026</td><td>Testing Service</td></tr>
+      <tr><td>First merit list</td><td>22 July 2026</td><td>Admissions Office</td></tr>
+      <tr><td>Orientation</td><td>18 August 2026</td><td>Student Affairs</td></tr>
+    </table>
+  </section>
+
+  <section id="research" class="section">
+    <p class="tag">Research & Innovation</p>
+    <h2>Ideas that answer regional needs</h2>
+    <div class="cards">
+      <div class="card"><h3>Sustainable Energy Centre</h3><p>Renewable energy, smart grids, and rural electrification.</p></div>
+      <div class="card"><h3>Smart Infrastructure Group</h3><p>Flood-resilient roads, bridges, housing, and planning.</p></div>
+      <div class="card"><h3>Water and Climate Lab</h3><p>Water treatment, climate monitoring, and environmental safety.</p></div>
+    </div>
+  </section>
+
+  <section id="life" class="section gray">
+    <p class="tag">Campus Life</p>
+    <h2>Learning beyond classrooms</h2>
+    <div class="cards">
+      <div class="card"><h3>Library</h3><p>Books, journals, theses, reading rooms, and digital resources.</p></div>
+      <div class="card"><h3>Hostels</h3><p>Separate boys and girls hostels with student support offices.</p></div>
+      <div class="card"><h3>Sports</h3><p>Sports week, grounds, indoor games, and student societies.</p></div>
+      <div class="card"><h3>Scholarships</h3><p>Need-based, merit-based, and government-supported schemes.</p></div>
+    </div>
+  </section>
+
+  <section id="contact" class="section two-col">
+    <div>
+      <p class="tag">Contact</p>
+      <h2>Reach MAUEST</h2>
+      <p><b>Address:</b> Main University Road, Sakrand, Sindh, Pakistan</p>
+      <p><b>Phone:</b> +92 244 937 4401</p>
+      <p><b>Email:</b> info@mauest.edu.pk</p>
+      <p><b>Admissions:</b> admissions@mauest.edu.pk</p>
+    </div>
+
+    <form>
+      <input type="text" placeholder="Your Name" />
+      <input type="email" placeholder="Your Email" />
+      <select>
+        <option>Admissions</option>
+        <option>Examinations</option>
+        <option>Department</option>
+        <option>Hostel</option>
+      </select>
+      <textarea placeholder="Write your message"></textarea>
+      <button type="button">Submit Query</button>
+    </form>
+  </section>
+
+  <footer>
+    <div>
+      <h2>MAUEST</h2>
+      <p>Mehr Awam University of Engineering, Science & Technology</p>
+    </div>
+    <p>Copyright 2026 MAUEST. Fictional university website.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
